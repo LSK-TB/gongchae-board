@@ -1,6 +1,75 @@
 {
-  "updatedAt": "2026-11-30T03:00:14.968Z",
+  "updatedAt": "2026-11-30T22:58:50.705Z",
   "postings": [
+    {
+      "id": "jobalio:306616",
+      "source": "jobalio",
+      "sourceId": "306616",
+      "title": "한국농촌경제연구원 2026년 제10차 청년인턴(장애인 제한경쟁) 채용 공고",
+      "org": "한국농촌경제연구원",
+      "orgType": "공공기관",
+      "regions": [
+        "전남",
+        "광주"
+      ],
+      "education": "고졸이상",
+      "fields": [
+        "사무"
+      ],
+      "employmentType": "인턴",
+      "headcount": 2,
+      "startDate": "2026-11-02",
+      "deadline": "2026-11-16",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=306616",
+      "summary": "- 청년고용촉진특별법시행령 제2조에 해당하는 자(34세 이하)\n- 장애인고용촉진 및 직업재활법 시행령 제3조의 장애인으로 「장애인복지법」에 의하여 시군구에서 교부한 장애인 복지카드 또는 장애인 증명서를 소지한 자\n- 국가공무원법 제33조에 의한 결격사유가 없는 자\n- 고등학교 졸업 이상\n- 전공 불문\n- 성별 등 제한 없음",
+      "collectedAt": "2026-11-16T01:27:47.899Z"
+    },
+    {
+      "id": "jobalio:306526",
+      "source": "jobalio",
+      "sourceId": "306526",
+      "title": "[안전보건공단] 개방형 직위(홍보부장, AI혁신부장) 모집 공고",
+      "org": "한국산업안전보건공단",
+      "orgType": "공공기관",
+      "regions": [
+        "울산"
+      ],
+      "education": "고졸이상",
+      "fields": [
+        "사무"
+      ],
+      "employmentType": "계약직",
+      "headcount": 2,
+      "startDate": "2026-10-30",
+      "deadline": "2026-11-16",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=306526",
+      "summary": "- 공단 「인사규정」 제18조에 해당하지 않는 사람\n- 정년(임용예정일 기준 만 60세)에 도달하지 않는 사람\n- 임용예정일 즉시 근무가 가능한 사람\n- 추가 구체적 자격요건 등 자세한 내용은 첨부파일의 채용공고문 참조",
+      "collectedAt": "2026-11-16T01:27:47.899Z"
+    },
+    {
+      "id": "jobalio:306525",
+      "source": "jobalio",
+      "sourceId": "306525",
+      "title": "[안전보건공단] 별정직 기관장(산업안전보건연구원장, 서울광역본부장, 부산광역본부장) 모집 공고",
+      "org": "한국산업안전보건공단",
+      "orgType": "공공기관",
+      "regions": [
+        "서울",
+        "부산",
+        "울산"
+      ],
+      "education": "고졸이상",
+      "fields": [
+        "사무"
+      ],
+      "employmentType": "계약직",
+      "headcount": 3,
+      "startDate": "2026-10-30",
+      "deadline": "2026-11-16",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=306525",
+      "summary": "- 공단 「인사규정」 제18조에 해당하지 않는 사람\n- 정년(임용예정일 기준 만60세)에 도달하지 않는 사람\n- 임용예정일 즉시 근무가 가능한 사람\n- 추가 구체적 자격요건 등 자세한 내용은 첨부파일의 채용공고문 참조",
+      "collectedAt": "2026-11-16T01:27:47.899Z"
+    },
     {
       "id": "jobalio:306513",
       "source": "jobalio",
