@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-03T12:08:14.935Z",
+  "updatedAt": "2026-12-04T10:51:39.417Z",
   "postings": [
+    {
+      "id": "jobalio:306742",
+      "source": "jobalio",
+      "sourceId": "306742",
+      "title": "한국노동연구원 기간제 행정원 채용 공고",
+      "org": "한국노동연구원",
+      "orgType": "공공기관",
+      "regions": [
+        "세종"
+      ],
+      "education": "고졸이상",
+      "fields": [
+        "사무"
+      ],
+      "employmentType": "계약직",
+      "headcount": 1,
+      "startDate": "2026-11-05",
+      "deadline": "2026-11-19",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=306742",
+      "summary": "1. 전공 무관, 고졸 및 학사학위 소지자(졸업예정자 포함)\n2. 2026년 12월 중 입사 가능자\n3. 남자의 경우 채용예정일 기준 군필 또는 면제자\n4. 채용예정일 기준으로 연령이 우리 원 정년인 만 60세 이내인 자(우리 원 인사규정 제50조)\n5. 결격사유에 해당이 없는 자(결격사유 발견 시 임용 후에도 임용취소 가능)",
+      "collectedAt": "2026-11-19T02:52:12.837Z"
+    },
     {
       "id": "jobalio:306612",
       "source": "jobalio",
