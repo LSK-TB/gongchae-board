@@ -1,6 +1,95 @@
 {
-  "updatedAt": "2026-12-07T02:56:21.768Z",
+  "updatedAt": "2026-12-07T23:26:38.868Z",
   "postings": [
+    {
+      "id": "jobalio:306846",
+      "source": "jobalio",
+      "sourceId": "306846",
+      "title": "2026년 제6차 장애인기업종합지원센터 직원채용 공고(기간제 채용)_중부_충남, 아산",
+      "org": "재단법인 장애인기업종합지원센터",
+      "orgType": "공공기관",
+      "regions": [
+        "충남"
+      ],
+      "education": "고졸이상",
+      "fields": [
+        "사무"
+      ],
+      "employmentType": "계약직",
+      "headcount": 2,
+      "startDate": "2026-11-09",
+      "deadline": "2026-11-23",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=306846",
+      "summary": "ㅇ 6급 임용자격기준(공고일 기준)\n- 아래의 1)~3) 자격요건 중 1개 이상을 충족하는 자\n1) 4년제 대학졸업자\n2) 전문대학 졸업 후 관련업무 2년 이상인자\n3) 고등학교 졸업 후 관련업무 4년 이상인자",
+      "collectedAt": "2026-11-23T02:03:29.046Z"
+    },
+    {
+      "id": "jobalio:306845",
+      "source": "jobalio",
+      "sourceId": "306845",
+      "title": "2026년 제6차 장애인기업종합지원센터 직원채용 공고(기간제 채용)_서부_익산",
+      "org": "재단법인 장애인기업종합지원센터",
+      "orgType": "공공기관",
+      "regions": [
+        "전북"
+      ],
+      "education": "고졸이상",
+      "fields": [
+        "사무"
+      ],
+      "employmentType": "계약직",
+      "headcount": 1,
+      "startDate": "2026-11-09",
+      "deadline": "2026-11-23",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=306845",
+      "summary": "ㅇ 6급 임용자격기준(공고일 기준)\n- 아래의 1)~3) 자격요건 중 1개 이상을 충족하는 자\n1) 4년제 대학졸업자\n2) 전문대학 졸업 후 관련업무 2년 이상인자\n3) 고등학교 졸업 후 관련업무 4년 이상인자",
+      "collectedAt": "2026-11-23T02:03:29.046Z"
+    },
+    {
+      "id": "jobalio:306843",
+      "source": "jobalio",
+      "sourceId": "306843",
+      "title": "2026년 제6차 장애인기업종합지원센터 직원채용 공고(기간제 채용)_동부_안동, 진주",
+      "org": "재단법인 장애인기업종합지원센터",
+      "orgType": "공공기관",
+      "regions": [
+        "경북",
+        "경남"
+      ],
+      "education": "고졸이상",
+      "fields": [
+        "사무"
+      ],
+      "employmentType": "계약직",
+      "headcount": 3,
+      "startDate": "2026-11-09",
+      "deadline": "2026-11-23",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=306843",
+      "summary": "ㅇ 6급 임용자격기준(공고일 기준)\n- 아래의 1)~3) 자격요건 중 1개 이상을 충족하는 자\n1) 4년제 대학졸업자\n2) 전문대학 졸업 후 관련업무 2년 이상인자\n3) 고등학교 졸업 후 관련업무 4년 이상인자",
+      "collectedAt": "2026-11-23T02:03:29.046Z"
+    },
+    {
+      "id": "jobalio:306822",
+      "source": "jobalio",
+      "sourceId": "306822",
+      "title": "2026년 창업진흥원 제2차 전문계약직(본부장) 채용 공고",
+      "org": "창업진흥원",
+      "orgType": "공공기관",
+      "regions": [
+        "세종"
+      ],
+      "education": "고졸이상",
+      "fields": [
+        "사무"
+      ],
+      "employmentType": "계약직",
+      "headcount": 1,
+      "startDate": "2026-11-09",
+      "deadline": "2026-11-23",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=306822",
+      "summary": "공통 및 전문계약직「가급」에 해당되는 자\n\n<공통>\nㅇ 창업진흥원 채용 결격사유에 해당하지 않는 자(붙임5 참조)\nㅇ 병역법에 의한 병역의무를 기피한 사실이 없는 자\nㅇ 해외여행에 결격사유가 없는 자\nㅇ 채용 즉시 근무 가능한 자\n※ 위 조건 모두 충족 필수\n\n<전문계약직 「가급」>\nㅇ 다음의 지원자격 ① ~ ② 중 1개 이상을 충족하는 자\n① 박사 또는 석사학위를 취득한 후 공무원, 공공기관, 민간기업 등 근무경력\n15년 또는 20년 이상인 자\n② 공무원, 공공기관, 민간기업 등 근무경력 25년 이상인 자",
+      "collectedAt": "2026-11-23T02:03:29.046Z"
+    },
     {
       "id": "jobalio:306801",
       "source": "jobalio",
