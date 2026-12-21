@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-21T00:50:04.731Z",
+  "updatedAt": "2026-12-21T19:35:58.815Z",
   "postings": [
+    {
+      "id": "jobalio:307372",
+      "source": "jobalio",
+      "sourceId": "307372",
+      "title": "국방기술진흥연구소 2026년 기간제 정기채용",
+      "org": "국방기술진흥연구소",
+      "orgType": "공공기관",
+      "regions": [
+        "대전",
+        "울산",
+        "전남",
+        "광주",
+        "경북",
+        "경남"
+      ],
+      "education": "고졸이상",
+      "fields": [
+        "사무",
+        "전기",
+        "전자",
+        "전산·IT",
+        "통신"
+      ],
+      "employmentType": "계약직",
+      "headcount": 42,
+      "startDate": "2026-11-23",
+      "deadline": "2026-12-07",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=307372",
+      "summary": "[공통요건] 공고문 명시 결격사유 미해당자\n[직무별 요건] 세부 직무별 요건은 공고문 참조",
+      "collectedAt": "2026-12-07T02:56:21.768Z"
+    },
     {
       "id": "jobalio:307598",
       "source": "jobalio",
